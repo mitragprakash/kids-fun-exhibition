@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Kids Fun Exhibition — A World of Fun Awaits! Explore art & crafts, science experiments, puzzles, toys, storytelling, and magic shows for the whole family."
+  />
+  <title>Kids Fun Exhibition | A World of Fun Awaits!</title>
+
+  <!-- Playful rounded Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative floating confetti canvas for celebratory button clicks -->
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       HEADER & RESPONSIVE NAVIGATION
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#hero" class="brand-logo" aria-label="Kids Fun Exhibition Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+            <circle cx="24" cy="24" r="22" fill="#FFD166" stroke="#FFFFFF" stroke-width="3" />
+            <path d="M11 29 C11 19, 37 19, 37 29" stroke="#FF6B9D" stroke-width="4" stroke-linecap="round" />
+            <path d="M15 29 C15 22, 33 22, 33 29" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" />
+            <path d="M19 29 C19 25, 29 25, 29 29" stroke="#34D399" stroke-width="4" stroke-linecap="round" />
+            <circle cx="14" cy="14" r="3" fill="#FF8A3D" />
+            <circle cx="34" cy="14" r="2.5" fill="#8B5CF6" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Kids Fun</strong>
+          <small>Exhibition</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#attractions" class="nav-link">Attractions</a></li>
+          <li><a href="#highlights" class="nav-link">Highlights</a></li>
+          <li><a href="#details" class="nav-link">Event Details</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        </ul>
+        <a href="#register" class="btn btn-primary btn-sm nav-cta">
+          Book Your Tickets
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <!-- Floating Cartoon Decorations -->
+      <div class="hero-decorations" aria-hidden="true">
+        <!-- Smiling Sun -->
+        <svg class="deco deco-sun" viewBox="0 0 100 100" width="90" height="90">
+          <g fill="#FFD166">
+            <circle cx="50" cy="50" r="26" />
+            <path d="M50 8 L55 20 L45 20 Z" />
+            <path d="M50 92 L55 80 L45 80 Z" />
+            <path d="M8 50 L20 45 L20 55 Z" />
+            <path d="M92 50 L80 45 L80 55 Z" />
+            <path d="M20 20 L31 25 L25 31 Z" />
+            <path d="M80 80 L69 75 L75 69 Z" />
+            <path d="M80 20 L75 31 L69 25 Z" />
+            <path d="M20 80 L25 69 L31 75 Z" />
+          </g>
+          <circle cx="42" cy="46" r="3" fill="#4A2C2A" />
+          <circle cx="58" cy="46" r="3" fill="#4A2C2A" />
+          <path d="M42 55 Q50 63 58 55" stroke="#4A2C2A" stroke-width="3" fill="none" stroke-linecap="round" />
+        </svg>
+
+        <!-- Fluffy Cloud Left -->
+        <svg class="deco deco-cloud-1" viewBox="0 0 160 90" width="140" height="80">
+          <path
+            d="M34 72 H128 C142 72 152 62 152 49 C152 37 142 28 130 27 C125 13 111 4 95 4 C78 4 63 14 59 30 C55 28 50 27 45 27 C27 27 12 40 12 55 C12 65 22 72 34 72 Z"
+            fill="#FFFFFF"
+            fill-opacity="0.92"
+          />
+        </svg>
+
+        <!-- Fluffy Cloud Right -->
+        <svg class="deco deco-cloud-2" viewBox="0 0 160 90" width="120" height="68">
+          <path
+            d="M34 72 H128 C142 72 152 62 152 49 C152 37 142 28 130 27 C125 13 111 4 95 4 C78 4 63 14 59 30 C55 28 50 27 45 27 C27 27 12 40 12 55 C12 65 22 72 34 72 Z"
+            fill="#FFFFFF"
+            fill-opacity="0.88"
+          />
+        </svg>
+
+        <!-- Floating Balloons -->
+        <svg class="deco deco-balloon-1" viewBox="0 0 70 120" width="60" height="100">
+          <path d="M35 76 Q29 94 37 116" stroke="#FFFFFF" stroke-width="2.5" fill="none" />
+          <ellipse cx="35" cy="40" rx="26" ry="32" fill="#FF6B9D" />
+          <ellipse cx="26" cy="28" rx="6" ry="11" fill="#FFFFFF" fill-opacity="0.35" transform="rotate(-18 26 28)" />
+          <polygon points="35,72 30,78 40,78" fill="#FF6B9D" />
+        </svg>
+
+        <svg class="deco deco-balloon-2" viewBox="0 0 70 120" width="54" height="90">
+          <path d="M35 76 Q41 94 33 116" stroke="#FFFFFF" stroke-width="2.5" fill="none" />
+          <ellipse cx="35" cy="40" rx="25" ry="31" fill="#34D399" />
+          <ellipse cx="26" cy="28" rx="6" ry="10" fill="#FFFFFF" fill-opacity="0.35" transform="rotate(-18 26 28)" />
+          <polygon points="35,71 30,77 40,77" fill="#34D399" />
+        </svg>
+
+        <!-- Twinkling Stars -->
+        <svg class="deco deco-star-1" viewBox="0 0 40 40" width="32" height="32">
+          <polygon points="20,2 25,14 38,15 28,24 31,37 20,30 9,37 12,24 2,15 15,14" fill="#FFD166" />
+        </svg>
+        <svg class="deco deco-star-2" viewBox="0 0 40 40" width="26" height="26">
+          <polygon points="20,2 25,14 38,15 28,24 31,37 20,30 9,37 12,24 2,15 15,14" fill="#FF8A3D" />
+        </svg>
+        <svg class="deco deco-star-3" viewBox="0 0 40 40" width="28" height="28">
+          <polygon points="20,2 25,14 38,15 28,24 31,37 20,30 9,37 12,24 2,15 15,14" fill="#8B5CF6" />
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Grand Family Weekend • Ages 3–12 &amp; Parents</span>
+          </div>
+
+          <h1 class="hero-title">A World of Fun Awaits!</h1>
+          <p class="hero-subtitle">Explore, Play, Learn &amp; Create!</p>
+          <p class="hero-description">
+            Step into a vibrant wonderland packed with hands-on crafts, safe science magic,
+            giant puzzle arenas, puppet shows, and unforgettable family smiles!
+          </p>
+
+          <!-- Date & Venue Highlight Pills -->
+          <div class="hero-meta" role="list" aria-label="Exhibition Date and Venue">
+            <div class="meta-pill" role="listitem">
+              <span class="meta-icon" aria-hidden="true">📅</span>
+              <div>
+                <small>Dates</small>
+                <strong>Dec 19 – 20, 2026</strong>
+              </div>
+            </div>
+            <div class="meta-pill" role="listitem">
+              <span class="meta-icon" aria-hidden="true">📍</span>
+              <div>
+                <small>Venue</small>
+                <strong>Sunshine Pavilion, Wonder Park</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prominent Primary CTA -->
+          <div class="hero-actions">
+            <a href="#register" class="btn btn-primary btn-lg btn-glow" id="heroBookBtn">
+              <span>🎟️ Book Your Tickets</span>
+            </a>
+            <a href="#attractions" class="btn btn-secondary btn-lg">
+              <span>Explore Zones ↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Eye-Catching Kids Exhibition Banner Visual -->
+        <div class="hero-visual">
+          <div class="hero-banner-frame">
+            <div class="rainbow-arch" aria-hidden="true"></div>
+            <img
+              src="assets/hero-banner.jpg"
+              alt="Happy children exploring colorful tents, balloons, toys, and a rainbow at the Kids Fun Exhibition"
+              class="hero-banner-img"
+            />
+            <div class="floating-ticket-tag">
+              <span class="tag-emoji" aria-hidden="true">✨</span>
+              <div>
+                <strong>6 Magical Zones</strong>
+                <small>10:00 AM – 6:00 PM</small>
+              </div>
+            </div>
+            <div class="floating-gift-tag">
+              <span class="tag-emoji" aria-hidden="true">🎁</span>
+              <span>Free Goodie Bag!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Playful Wave Divider -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path
+            d="M0,48 C240,110 480,0 720,56 C960,112 1200,12 1440,56 L1440,110 L0,110 Z"
+            fill="#FFFDF7"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ABOUT THE EXHIBITION
+         ========================================================= -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-illustration reveal">
+          <div class="about-card-art">
+            <!-- Custom Playful Rainbow & Toy Blocks SVG Illustration -->
+            <svg viewBox="0 0 420 340" class="about-svg" role="img" aria-label="Playful rainbow, stars, rocket, and building blocks">
+              <rect x="16" y="16" width="388" height="308" rx="36" fill="#E0F7FF" />
+              <!-- Rainbow -->
+              <path d="M75 215 A135 135 0 0 1 345 215" fill="none" stroke="#FF6B9D" stroke-width="20" stroke-linecap="round" />
+              <path d="M95 215 A115 115 0 0 1 325 215" fill="none" stroke="#FF8A3D" stroke-width="20" stroke-linecap="round" />
+              <path d="M115 215 A95 95 0 0 1 305 215" fill="none" stroke="#FFD166" stroke-width="20" stroke-linecap="round" />
+              <path d="M135 215 A75 75 0 0 1 285 215" fill="none" stroke="#34D399" stroke-width="20" stroke-linecap="round" />
+              <path d="M155 215 A55 55 0 0 1 265 215" fill="none" stroke="#38BDF8" stroke-width="20" stroke-linecap="round" />
+              <!-- Clouds at rainbow ends -->
+              <circle cx="72" cy="222" r="24" fill="#FFFFFF" />
+              <circle cx="96" cy="216" r="28" fill="#FFFFFF" />
+              <circle cx="122" cy="224" r="22" fill="#FFFFFF" />
+              <circle cx="298" cy="224" r="22" fill="#FFFFFF" />
+              <circle cx="324" cy="216" r="28" fill="#FFFFFF" />
+              <circle cx="348" cy="222" r="24" fill="#FFFFFF" />
+              <!-- Toy Blocks -->
+              <rect x="120" y="238" width="54" height="54" rx="12" fill="#FFD166" stroke="#FFFFFF" stroke-width="4" />
+              <text x="147" y="274" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="28" font-weight="700" fill="#7C2D12">A</text>
+              <rect x="182" y="238" width="54" height="54" rx="12" fill="#FF6B9D" stroke="#FFFFFF" stroke-width="4" />
+              <text x="209" y="274" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">B</text>
+              <rect x="244" y="238" width="54" height="54" rx="12" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="4" />
+              <text x="271" y="274" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">C</text>
+              <!-- Cute Rocket -->
+              <g transform="translate(290, 48) rotate(18)">
+                <path d="M24 0 C38 14 42 36 38 56 L10 56 C6 36 10 14 24 0 Z" fill="#FF8A3D" />
+                <circle cx="24" cy="28" r="8" fill="#E0F7FF" stroke="#FFFFFF" stroke-width="3" />
+                <path d="M10 44 L0 58 L12 56 Z" fill="#FF6B9D" />
+                <path d="M38 44 L48 58 L36 56 Z" fill="#FF6B9D" />
+                <path d="M16 56 L24 72 L32 56 Z" fill="#FFD166" />
+              </g>
+              <!-- Stars -->
+              <polygon points="72,62 76,72 87,73 79,80 81,91 72,85 63,91 65,80 57,73 68,72" fill="#FFD166" />
+              <polygon points="210,44 213,51 221,52 215,57 217,65 210,61 203,65 205,57 199,52 207,51" fill="#8B5CF6" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow eyebrow-pink">About The Exhibition</span>
+          <h2 class="section-title">Welcome to the World of Little Wonders!</h2>
+          <p class="lead-text">
+            Designed especially for curious young minds and joyful families, the
+            <strong>Kids Fun Exhibition</strong> transforms Sunshine Pavilion into a vibrant playground
+            of discovery where every corner sparks laughter and learning.
+          </p>
+          <p class="body-text">
+            From mixing colourful science potions and crafting take-home masterpieces to solving
+            team puzzles and cheering at live magic shows, children are encouraged to touch, build,
+            imagine, and shine in a safe, welcoming indoor-outdoor festival environment.
+          </p>
+
+          <div class="pillar-grid">
+            <div class="pillar-item pillar-yellow">
+              <span class="pillar-icon" aria-hidden="true">💡</span>
+              <div>
+                <h3>Creativity</h3>
+                <p>Paint, sculpt, and craft freely with kid-safe supplies.</p>
+              </div>
+            </div>
+            <div class="pillar-item pillar-sky">
+              <span class="pillar-icon" aria-hidden="true">🚀</span>
+              <div>
+                <h3>Imagination</h3>
+                <p>Interactive fairy tales, puppet theatres, and wonder stages.</p>
+              </div>
+            </div>
+            <div class="pillar-item pillar-mint">
+              <span class="pillar-icon" aria-hidden="true">🧪</span>
+              <div>
+                <h3>Playful Learning</h3>
+                <p>Hands-on STEM demos and brain-teasing wooden puzzles.</p>
+              </div>
+            </div>
+            <div class="pillar-item pillar-purple">
+              <span class="pillar-icon" aria-hidden="true">💛</span>
+              <div>
+                <h3>Family Joy</h3>
+                <p>Stroller-friendly paths, cozy parent lounges, and snack zones.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: ATTRACTIONS
+         ========================================================= -->
+    <section class="section attractions-section" id="attractions">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow eyebrow-purple">6 Play &amp; Discovery Zones</span>
+          <h2 class="section-title">Exciting Attractions for Every Explorer</h2>
+          <p class="section-subtitle">
+            Every ticket unlocks all six themed activity worlds—packed with friendly guides,
+            hands-on stations, and endless smiles!
+          </p>
+        </div>
+
+        <div class="attractions-grid">
+          <!-- Card 1: Art & Craft Corner -->
+          <article class="attraction-card card-pink reveal">
+            <div class="card-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="108" height="90">
+                <circle cx="60" cy="52" r="42" fill="#FFE4EE" />
+                <!-- Palette -->
+                <path d="M30 56 C26 36, 52 22, 74 30 C92 36, 94 60, 78 70 C70 75, 62 67, 57 68 C51 70, 52 79, 43 77 C34 75, 31 66, 30 56 Z" fill="#FFD166" stroke="#FF6B9D" stroke-width="3" />
+                <circle cx="48" cy="40" r="5" fill="#FF6B9D" />
+                <circle cx="66" cy="37" r="5" fill="#38BDF8" />
+                <circle cx="78" cy="50" r="5" fill="#34D399" />
+                <circle cx="42" cy="56" r="5" fill="#8B5CF6" />
+                <!-- Paintbrush -->
+                <rect x="74" y="16" width="8" height="44" rx="4" transform="rotate(32 74 16)" fill="#FF8A3D" />
+              </svg>
+            </div>
+            <span class="zone-tag">Ages 3–12</span>
+            <h3>🎨 Art &amp; Craft Corner</h3>
+            <p>
+              Rainbow finger-painting, origami animals, clay modelling, and custom friendship
+              bracelets kids can proudly carry home.
+            </p>
+          </article>
+
+          <!-- Card 2: Fun Games & Puzzles -->
+          <article class="attraction-card card-sky reveal">
+            <div class="card-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="108" height="90">
+                <circle cx="60" cy="52" r="42" fill="#E0F4FF" />
+                <!-- Puzzle Piece 1 -->
+                <path d="M32 32 H54 C54 25, 64 25, 64 32 H76 V52 C83 52, 83 62, 76 62 V74 H32 V32 Z" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3" />
+                <!-- Puzzle Piece 2 -->
+                <rect x="64" y="42" width="26" height="26" rx="6" fill="#FFD166" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="48" cy="52" r="5" fill="#FFFFFF" fill-opacity="0.7" />
+              </svg>
+            </div>
+            <span class="zone-tag">Team &amp; Solo</span>
+            <h3>🧩 Fun Games &amp; Puzzles</h3>
+            <p>
+              Giant floor jigsaw boards, ring-toss carnivals, memory matching challenges, and
+              friendly mini-tournaments for all ages.
+            </p>
+          </article>
+
+          <!-- Card 3: Science Experiments -->
+          <article class="attraction-card card-mint reveal">
+            <div class="card-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="108" height="90">
+                <circle cx="60" cy="52" r="42" fill="#DCFCE7" />
+                <!-- Flask -->
+                <path d="M50 22 H70 V38 L86 72 C88 77, 84 82, 78 82 H42 C36 82, 32 77, 34 72 L50 38 Z" fill="#FFFFFF" stroke="#10B981" stroke-width="3.5" />
+                <path d="M40 62 L80 62 L85 73 C86 77, 83 80, 78 80 H42 C37 80, 34 77, 35 73 Z" fill="#34D399" />
+                <circle cx="54" cy="48" r="4" fill="#38BDF8" />
+                <circle cx="66" cy="34" r="3" fill="#FF6B9D" />
+                <circle cx="58" cy="15" r="4.5" fill="#FFD166" />
+              </svg>
+            </div>
+            <span class="zone-tag">Wow Factor</span>
+            <h3>🔬 Science Experiments</h3>
+            <p>
+              Safe fizzy rainbow volcanoes, giant soap-bubble domes, magnetic race tracks, and
+              glow-in-the-dark slime labs!
+            </p>
+          </article>
+
+          <!-- Card 4: Toys & Play Zone -->
+          <article class="attraction-card card-yellow reveal">
+            <div class="card-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="108" height="90">
+                <circle cx="60" cy="52" r="42" fill="#FEF3C7" />
+                <!-- Cute Teddy / Toy Blocks -->
+                <circle cx="42" cy="34" r="9" fill="#FF8A3D" />
+                <circle cx="78" cy="34" r="9" fill="#FF8A3D" />
+                <circle cx="60" cy="52" r="24" fill="#FBBF24" stroke="#FFFFFF" stroke-width="3" />
+                <ellipse cx="60" cy="58" rx="11" ry="8" fill="#FEF3C7" />
+                <circle cx="51" cy="47" r="3" fill="#4A2C2A" />
+                <circle cx="69" cy="47" r="3" fill="#4A2C2A" />
+                <circle cx="60" cy="55" r="3.5" fill="#4A2C2A" />
+              </svg>
+            </div>
+            <span class="zone-tag">Soft Play</span>
+            <h3>🧸 Toys &amp; Play Zone</h3>
+            <p>
+              Oversized foam building blocks, train tables, plush cuddle corners, and a safe
+              toddler soft-play wonderland.
+            </p>
+          </article>
+
+          <!-- Card 5: Storytelling Corner -->
+          <article class="attraction-card card-orange reveal">
+            <div class="card-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="108" height="90">
+                <circle cx="60" cy="52" r="42" fill="#FFEDD5" />
+                <!-- Open Storybook -->
+                <path d="M28 36 Q44 30 60 38 Q76 30 92 36 V74 Q76 68 60 76 Q44 68 28 74 Z" fill="#FFFFFF" stroke="#FF8A3D" stroke-width="3.5" />
+                <line x1="60" y1="38" x2="60" y2="76" stroke="#FF8A3D" stroke-width="3" />
+                <polygon points="60,16 63,23 71,24 65,29 67,36 60,32 53,36 55,29 49,24 57,23" fill="#FFD166" />
+              </svg>
+            </div>
+            <span class="zone-tag">Cozy Cushions</span>
+            <h3>📚 Storytelling Corner</h3>
+            <p>
+              Interactive fairy-tale adventures under glowing canopy lights with animated
+              storytellers, puppets, and sound effects!
+            </p>
+          </article>
+
+          <!-- Card 6: Magic & Entertainment Shows -->
+          <article class="attraction-card card-purple reveal">
+            <div class="card-illustration" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="108" height="90">
+                <circle cx="60" cy="52" r="42" fill="#EDE9FE" />
+                <!-- Magician Top Hat & Wand -->
+                <path d="M36 66 H84 L78 34 H42 Z" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="2.5" />
+                <rect x="28" y="64" width="64" height="10" rx="5" fill="#6D28D9" />
+                <rect x="39" y="54" width="42" height="8" fill="#FFD166" />
+                <polygon points="86,20 89,27 96,28 91,33 92,40 86,36 80,40 81,33 76,28 83,27" fill="#FF6B9D" />
+              </svg>
+            </div>
+            <span class="zone-tag">Every Hour</span>
+            <h3>🎭 Magic &amp; Entertainment Shows</h3>
+            <p>
+              Giggle-inducing comedy magicians, juggling clowns, balloon-twisting artists, and
+              lively musical parades on the Main Stage!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: EVENT HIGHLIGHTS
+         ========================================================= -->
+    <section class="section highlights-section" id="highlights">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow eyebrow-yellow">What Makes It Special</span>
+          <h2 class="section-title">Unforgettable Event Highlights</h2>
+          <p class="section-subtitle">
+            Non-stop excitement scheduled throughout the day so every family leaves with a
+            heart full of happy memories.
+          </p>
+        </div>
+
+        <div class="highlights-layout">
+          <ul class="highlights-list">
+            <li class="highlight-item hl-pink reveal">
+              <span class="hl-badge" aria-hidden="true">🎤</span>
+              <div class="hl-text">
+                <h3>Live Performances</h3>
+                <p>
+                  Hourly magic acts, musical puppet theatre, and energetic kids dance-alongs on
+                  the Rainbow Center Stage.
+                </p>
+              </div>
+            </li>
+
+            <li class="highlight-item hl-sky reveal">
+              <span class="hl-badge" aria-hidden="true">✂️</span>
+              <div class="hl-text">
+                <h3>Creative Workshops</h3>
+                <p>
+                  Guided mini-sessions in clay sculpting, paper rocket building, and DIY
+                  eco-friendly tote bag stamping.
+                </p>
+              </div>
+            </li>
+
+            <li class="highlight-item hl-orange reveal">
+              <span class="hl-badge" aria-hidden="true">🏆</span>
+              <div class="hl-text">
+                <h3>Fun Competitions</h3>
+                <p>
+                  Cheerful colouring contests, speed-puzzle sprints, and a Superhero &amp;
+                  Fairytale Costume Parade with ribbons for all!
+                </p>
+              </div>
+            </li>
+
+            <li class="highlight-item hl-mint reveal">
+              <span class="hl-badge" aria-hidden="true">🤸</span>
+              <div class="hl-text">
+                <h3>Interactive Activities</h3>
+                <p>
+                  Step inside a giant soap bubble, add bricks to our 12-foot Community LEGO Wall,
+                  and explore the Sensory Rainbow Tunnel.
+                </p>
+              </div>
+            </li>
+
+            <li class="highlight-item hl-purple reveal">
+              <span class="hl-badge" aria-hidden="true">🎁</span>
+              <div class="hl-text">
+                <h3>Exciting Gifts &amp; Surprises</h3>
+                <p>
+                  Every young explorer receives an Explorer Stamp Passport, sticker pack, balloon
+                  character, and a chance at hourly lucky draws!
+                </p>
+              </div>
+            </li>
+          </ul>
+
+          <!-- Mini Live Schedule Card -->
+          <aside class="schedule-board reveal" aria-label="Featured Daily Stage Schedule">
+            <div class="schedule-top">
+              <span class="schedule-pill">🌟 Daily Stage Schedule</span>
+              <h3>Don't Miss These Shows!</h3>
+            </div>
+            <div class="schedule-rows">
+              <div class="schedule-row">
+                <span class="time-tag">10:30 AM</span>
+                <div>
+                  <strong>Grand Rainbow Opening Parade</strong>
+                  <small>Main Stage • Mascots &amp; Music</small>
+                </div>
+              </div>
+              <div class="schedule-row">
+                <span class="time-tag">12:00 PM</span>
+                <div>
+                  <strong>Professor Fizzy's Mega Bubble Lab</strong>
+                  <small>Science Dome • Live Demo</small>
+                </div>
+              </div>
+              <div class="schedule-row">
+                <span class="time-tag">02:00 PM</span>
+                <div>
+                  <strong>The Great Abracadabra Magic Show</strong>
+                  <small>Main Stage • Comedy Magic</small>
+                </div>
+              </div>
+              <div class="schedule-row">
+                <span class="time-tag">03:30 PM</span>
+                <div>
+                  <strong>Little Artists Colouring &amp; Craft Finale</strong>
+                  <small>Craft Tent • Prizes &amp; Ribbons</small>
+                </div>
+              </div>
+              <div class="schedule-row">
+                <span class="time-tag">05:00 PM</span>
+                <div>
+                  <strong>Lucky Draw &amp; Surprise Toy Giveaway</strong>
+                  <small>Main Stage • All Passholders</small>
+                </div>
+              </div>
+            </div>
+            <a href="#register" class="btn btn-primary btn-full">Reserve Family Passes →</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: EVENT DETAILS
+         ========================================================= -->
+    <section class="section details-section" id="details">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow eyebrow-mint">Plan Your Visit</span>
+          <h2 class="section-title">Event Details at a Glance</h2>
+          <p class="section-subtitle">
+            Everything parents need to know for a smooth, stress-free, and magical family day out.
+          </p>
+        </div>
+
+        <div class="details-board reveal">
+          <div class="detail-card detail-sky">
+            <span class="detail-icon" aria-hidden="true">🎪</span>
+            <small>Event Name</small>
+            <h3>Kids Fun Exhibition</h3>
+            <p>Annual Family Creativity &amp; Play Festival</p>
+          </div>
+
+          <div class="detail-card detail-pink">
+            <span class="detail-icon" aria-hidden="true">📅</span>
+            <small>Date</small>
+            <h3>Dec 19 – 20, 2026</h3>
+            <p>Saturday &amp; Sunday Weekend Edition</p>
+          </div>
+
+          <div class="detail-card detail-yellow">
+            <span class="detail-icon" aria-hidden="true">⏰</span>
+            <small>Time</small>
+            <h3>10:00 AM – 6:00 PM</h3>
+            <p>All-day entry with hourly stage shows</p>
+          </div>
+
+          <div class="detail-card detail-mint">
+            <span class="detail-icon" aria-hidden="true">📍</span>
+            <small>Venue</small>
+            <h3>Sunshine Pavilion</h3>
+            <p>Wonder Park Convention Center, Hall B</p>
+          </div>
+
+          <div class="detail-card detail-purple detail-wide">
+            <span class="detail-icon" aria-hidden="true">🎟️</span>
+            <small>Entry Fee</small>
+            <h3>$10 Child • $15 Adult</h3>
+            <p>
+              Kids under 2 enter <strong>FREE</strong>! Grab a <strong>Family Bundle (2 Kids + 2 Adults) for $40</strong> — includes 2 surprise goodie bags.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: GALLERY
+         ========================================================= -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow eyebrow-orange">Sneak Peek</span>
+          <h2 class="section-title">Colourful Moments Waiting for You</h2>
+          <p class="section-subtitle">
+            Explore our activity zones—click any picture to view it up close!
+          </p>
+        </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="gallery-filters" role="group" aria-label="Filter gallery by activity">
+          <button type="button" class="filter-btn active" data-filter="all">All Zones</button>
+          <button type="button" class="filter-btn" data-filter="crafts">Art &amp; Crafts</button>
+          <button type="button" class="filter-btn" data-filter="science">Science</button>
+          <button type="button" class="filter-btn" data-filter="play">Toys &amp; Games</button>
+          <button type="button" class="filter-btn" data-filter="shows">Magic &amp; Stories</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item reveal" data-category="crafts">
+            <button type="button" class="gallery-trigger" data-title="Art &amp; Craft Rainbow Studio" data-caption="Kids painting rainbows, origami crafts, and colourful paper garlands.">
+              <img src="assets/gallery-art.svg" alt="Children painting rainbows and doing crafts in the Art and Craft Corner" loading="lazy" />
+              <figcaption>
+                <span class="gal-tag tag-pink">🎨 Art &amp; Craft</span>
+                <strong>Rainbow Painting Studio</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="science">
+            <button type="button" class="gallery-trigger" data-title="Bubbling Science Wonder Lab" data-caption="Safe foaming rainbow volcanoes and glowing planet experiments.">
+              <img src="assets/gallery-science.jpg" alt="Amazed kids in safety goggles watching a colourful foaming science experiment" loading="lazy" />
+              <figcaption>
+                <span class="gal-tag tag-mint">🔬 Science Lab</span>
+                <strong>Rainbow Volcano Demo</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="play">
+            <button type="button" class="gallery-trigger" data-title="Giant Puzzles &amp; Plush Play Zone" data-caption="Oversized wooden puzzles, pastel blocks, and cozy reading cushions.">
+              <img src="assets/gallery-games.jpg" alt="Children playing with giant wooden puzzle pieces and plush toys" loading="lazy" />
+              <figcaption>
+                <span class="gal-tag tag-sky">🧩 Toys &amp; Games</span>
+                <strong>Giant Puzzle Arena</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="shows">
+            <button type="button" class="gallery-trigger" data-title="Magic &amp; Wonder Stage Show" data-caption="Friendly magician pulling glowing stars and colourful ribbons from a top hat.">
+              <img src="assets/gallery-magic.jpg" alt="Magician performing star and ribbon tricks while children clap and laugh" loading="lazy" />
+              <figcaption>
+                <span class="gal-tag tag-purple">🎭 Magic Show</span>
+                <strong>Wonder Stage Tricks</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="shows">
+            <button type="button" class="gallery-trigger" data-title="Cozy Storytelling Canopy" data-caption="Interactive fairy-tale sessions with plush cushions, puppets, and twinkling lights.">
+              <img src="assets/gallery-story.svg" alt="Children sitting on rainbow cushions listening to an animated storyteller" loading="lazy" />
+              <figcaption>
+                <span class="gal-tag tag-orange">📚 Storytelling</span>
+                <strong>Fairy-Tale Reading Tent</strong>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="play">
+            <button type="button" class="gallery-trigger" data-title="Grand Exhibition Wonderland" data-caption="Colorful tents, floating balloons, giant toys, and family fun across every hall.">
+              <img src="assets/hero-banner.jpg" alt="Wide colorful view of the Kids Fun Exhibition wonderland" loading="lazy" />
+              <figcaption>
+                <span class="gal-tag tag-yellow">🎪 Main Arena</span>
+                <strong>Festival Wonderland</strong>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: CALL TO ACTION & TICKET REGISTRATION FORM
+         ========================================================= -->
+    <section class="section cta-section" id="register">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-copy">
+            <span class="section-eyebrow eyebrow-white">Limited Weekend Passes</span>
+            <h2>Let's Make Wonderful Memories!</h2>
+            <p class="cta-subtitle">
+              Bring your little explorers and enjoy a day full of fun!
+            </p>
+            <p class="cta-note">
+              Book online in 30 seconds to skip the gate queue and claim a complimentary
+              <strong>Explorer Stamp Passport &amp; Surprise Gift</strong> for every child.
+            </p>
+
+            <div class="cta-perks">
+              <span>✅ Instant Booking Pass</span>
+              <span>✅ Free Entry Under Age 2</span>
+              <span>✅ Easy Rescheduling</span>
+            </div>
+
+            <a href="#bookingForm" class="btn btn-sunshine btn-lg" id="ctaRegisterBtn">
+              🎉 Register Now
+            </a>
+          </div>
+
+          <!-- Working Ticket Registration / Enquiry Form -->
+          <div class="booking-card">
+            <form id="bookingForm" class="booking-form" novalidate>
+              <div class="form-header">
+                <h3>🎟️ Book Your Tickets / Enquiry</h3>
+                <p>Fill in your family details to reserve your passes.</p>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="parentName">Parent / Guardian Name *</label>
+                  <input
+                    type="text"
+                    id="parentName"
+                    name="parentName"
+                    placeholder="e.g., Maya Sharma"
+                    required
+                  />
+                  <span class="error-msg" id="parentNameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="e.g., maya@example.com"
+                    required
+                  />
+                  <span class="error-msg" id="emailError"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="e.g., +1 555 234 5678"
+                    required
+                  />
+                  <span class="error-msg" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="visitDate">Preferred Day *</label>
+                  <select id="visitDate" name="visitDate" required>
+                    <option value="Saturday, Dec 19, 2026">Saturday, Dec 19, 2026</option>
+                    <option value="Sunday, Dec 20, 2026">Sunday, Dec 20, 2026</option>
+                    <option value="Both Days Weekend Pass">Both Days (Weekend Fun)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="kidsCount">Children (Ages 2–12, $10 each)</label>
+                  <input type="number" id="kidsCount" name="kidsCount" min="0" max="15" value="2" />
+                </div>
+
+                <div class="form-group">
+                  <label for="adultsCount">Adults ($15 each)</label>
+                  <input type="number" id="adultsCount" name="adultsCount" min="1" max="15" value="2" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="favoriteZone">Favourite Activity Zone (Optional)</label>
+                <select id="favoriteZone" name="favoriteZone">
+                  <option value="All Zones">All Zones — Surprise Us!</option>
+                  <option value="Art &amp; Craft Corner">🎨 Art &amp; Craft Corner</option>
+                  <option value="Fun Games &amp; Puzzles">🧩 Fun Games &amp; Puzzles</option>
+                  <option value="Science Experiments">🔬 Science Experiments</option>
+                  <option value="Toys &amp; Play Zone">🧸 Toys &amp; Play Zone</option>
+                  <option value="Storytelling Corner">📚 Storytelling Corner</option>
+                  <option value="Magic &amp; Entertainment Shows">🎭 Magic &amp; Entertainment Shows</option>
+                </select>
+              </div>
+
+              <div class="price-summary" aria-live="polite">
+                <div>
+                  <span class="price-label">Estimated Total:</span>
+                  <small id="bundleHint">Family Bundle discount applied! (-$10)</small>
+                </div>
+                <strong class="price-amount" id="totalPrice">$40</strong>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                Confirm Ticket Registration ✨
+              </button>
+            </form>
+
+            <!-- Confirmation Pass State (shown after valid form submission) -->
+            <div class="booking-success" id="bookingSuccess" hidden>
+              <div class="success-confetti" aria-hidden="true">🎊 🎈 🎉</div>
+              <h3>Hooray! Your Tickets Are Reserved!</h3>
+              <p id="successMessage"></p>
+              <div class="ticket-stub">
+                <div class="stub-row">
+                  <span>Pass Code</span>
+                  <strong id="stubCode">KFE-2026-8421</strong>
+                </div>
+                <div class="stub-row">
+                  <span>Visit Day</span>
+                  <strong id="stubDate">Saturday, Dec 19, 2026</strong>
+                </div>
+                <div class="stub-row">
+                  <span>Guests</span>
+                  <strong id="stubGuests">2 Kids, 2 Adults</strong>
+                </div>
+                <div class="stub-row">
+                  <span>Estimated Fee</span>
+                  <strong id="stubTotal">$40</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn-secondary" id="bookAnotherBtn">
+                Book Another Family Pass
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 8: FOOTER
+       ========================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C360,85 1080,-5 1440,40 L1440,80 L0,80 Z" fill="#1E1B4B" />
+      </svg>
+    </div>
+
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo footer-logo">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+              <circle cx="24" cy="24" r="22" fill="#FFD166" />
+              <path d="M11 29 C11 19, 37 19, 37 29" stroke="#FF6B9D" stroke-width="4" stroke-linecap="round" />
+              <path d="M15 29 C15 22, 33 22, 33 29" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" />
+              <path d="M19 29 C19 25, 29 25, 29 29" stroke="#34D399" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Kids Fun</strong>
+            <small>Exhibition</small>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          Creating colourful childhood memories through play, art, science, and imagination.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Exhibition</a></li>
+          <li><a href="#attractions">Attractions</a></li>
+          <li><a href="#highlights">Event Highlights</a></li>
+          <li><a href="#details">Dates &amp; Venue</a></li>
+          <li><a href="#gallery">Photo Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>
+            <span aria-hidden="true">📞</span>
+            <a href="tel:+15552348910">+1 (555) 234-8910</a>
+          </li>
+          <li>
+            <span aria-hidden="true">✉️</span>
+            <a href="mailto:hello@kidsfunexhibition.com">hello@kidsfunexhibition.com</a>
+          </li>
+          <li>
+            <span aria-hidden="true">📍</span>
+            <span>Sunshine Pavilion, Wonder Park</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow the Fun</h4>
+        <div class="social-icons">
+          <a href="#contact" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.8C2.4 3.9 4 2.4 7.1 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.4a6.4 6.4 0 1 0 0 12.8 6.4 6.4 0 0 0 0-12.8zm0 10.5a4.1 4.1 0 1 1 0-8.2 4.1 4.1 0 0 1 0 8.2zm6.7-12.2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Kids Fun Exhibition. All Rights Reserved. Made with joy for little explorers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">
+        &times;
+      </button>
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
